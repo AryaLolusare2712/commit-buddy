@@ -10,7 +10,7 @@ Reads your staged git diff and suggests 3 conventional commit messages so you ca
 - Optional `--llm` mode using `GEMINI_API_KEY` from `.env`, with automatic fallback to local heuristics on any error.
 - Clear error messages when not inside a git repo or when nothing is staged.
 
-![demo](docs/demo.gif) <!-- TODO: add screenshot/GIF -->
+![commit-buddy demo](docs/demo.svg)
 
 ## Install
 
