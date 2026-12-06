@@ -1,0 +1,10 @@
+diff --git a/src/auth/token.py b/src/auth/token.py
+index 1111111..2222222 100644
+--- a/src/auth/token.py
++++ b/src/auth/token.py
+@@ -10,5 +10,8 @@ def verify_token(token: str) -> bool:
+-    return token != ""
++    # Fix null byte bug when token has whitespace
++    if not token or "\x00" in token:
++        return False
++    return len(token.strip()) > 0
